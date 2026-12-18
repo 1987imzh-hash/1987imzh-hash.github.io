@@ -1,0 +1,132 @@
+{
+  "updated": "2026-12-18",
+  "note": "affiliate_url이 비어 있으면 search_url(쿠팡 검색)로 연결됩니다. 쿠팡 파트너스 승인 후 각 제품의 affiliate_url에 발급받은 링크를 넣으면 페이지를 고치지 않아도 버튼이 자동으로 파트너스 링크로 바뀝니다.",
+  "slots": {
+    "monitor-v27q100": {
+      "name": "주연테크 V27Q100",
+      "category": "27인치 모니터",
+      "search_url": "https://www.coupang.com/np/search?q=%EC%A3%BC%EC%97%B0%ED%85%8C%ED%81%AC%20V27Q100",
+      "affiliate_url": ""
+    },
+    "monitor-q27b36": {
+      "name": "알파스캔 AOC Q27B36",
+      "category": "27인치 모니터",
+      "search_url": "https://www.coupang.com/np/search?q=%EC%95%8C%ED%8C%8C%EC%8A%A4%EC%BA%94%20AOC%20Q27B36",
+      "affiliate_url": ""
+    },
+    "monitor-q27q50gn": {
+      "name": "알파스캔 콘퀘스트 27Q50GN",
+      "category": "27인치 모니터",
+      "search_url": "https://www.coupang.com/np/search?q=%EC%95%8C%ED%8C%8C%EC%8A%A4%EC%BA%94%20%EC%BD%98%ED%80%98%EC%8A%A4%ED%8A%B8%2027Q50GN",
+      "affiliate_url": ""
+    },
+    "monitor-tfg27f14p2": {
+      "name": "한성컴퓨터 TFG27F14P2",
+      "category": "27인치 모니터",
+      "search_url": "https://www.coupang.com/np/search?q=%ED%95%9C%EC%84%B1%EC%BB%B4%ED%93%A8%ED%84%B0%20TFG27F14P2",
+      "affiliate_url": ""
+    },
+    "monitor-27ms500": {
+      "name": "LG전자 27MS500",
+      "category": "27인치 모니터",
+      "search_url": "https://www.coupang.com/np/search?q=LG%EC%A0%84%EC%9E%90%2027MS500",
+      "affiliate_url": ""
+    },
+    "arm-nb-f80": {
+      "name": "노스바유 NB F80",
+      "category": "모니터암",
+      "search_url": "https://www.coupang.com/np/search?q=%EB%85%B8%EC%8A%A4%EB%B0%94%EC%9C%A0%20NB%20F80%20%EB%AA%A8%EB%8B%88%ED%84%B0%EC%95%94",
+      "affiliate_url": ""
+    },
+    "arm-camel-ca1": {
+      "name": "카멜마운트 CA1",
+      "category": "모니터암",
+      "search_url": "https://www.coupang.com/np/search?q=%EC%B9%B4%EB%A9%9C%EB%A7%88%EC%9A%B4%ED%8A%B8%20CA1%20%EB%AA%A8%EB%8B%88%ED%84%B0%EC%95%94",
+      "affiliate_url": ""
+    },
+    "arm-camel-ca1h": {
+      "name": "카멜마운트 CA1H",
+      "category": "모니터암",
+      "search_url": "https://www.coupang.com/np/search?q=%EC%B9%B4%EB%A9%9C%EB%A7%88%EC%9A%B4%ED%8A%B8%20CA1H%20%EB%AA%A8%EB%8B%88%ED%84%B0%EC%95%94",
+      "affiliate_url": ""
+    },
+    "kb-aula-f75": {
+      "name": "AULA F75 독거미",
+      "category": "키보드",
+      "search_url": "https://www.coupang.com/np/search?q=AULA%20F75%20%EB%8F%85%EA%B1%B0%EB%AF%B8%20%ED%82%A4%EB%B3%B4%EB%93%9C",
+      "affiliate_url": ""
+    },
+    "kb-aula-f87pro": {
+      "name": "AULA F87 Pro (저소음)",
+      "category": "키보드",
+      "search_url": "https://www.coupang.com/np/search?q=AULA%20F87%20Pro%20%EC%A0%80%EC%86%8C%EC%9D%8C%20%ED%82%A4%EB%B3%B4%EB%93%9C",
+      "affiliate_url": ""
+    },
+    "kb-flowerflow-ak47": {
+      "name": "프리플로우 Archon AK47 / AK74",
+      "category": "키보드",
+      "search_url": "https://www.coupang.com/np/search?q=%ED%94%84%EB%A6%AC%ED%94%8C%EB%A1%9C%EC%9A%B0%20%EC%95%84%EC%BD%98%20AK74%20%ED%82%A4%EB%B3%B4%EB%93%9C",
+      "affiliate_url": ""
+    },
+    "kb-gkg108r": {
+      "name": "주연테크 긱스타 GKG108R",
+      "category": "키보드",
+      "search_url": "https://www.coupang.com/np/search?q=%EC%A3%BC%EC%97%B0%ED%85%8C%ED%81%AC%20%EA%B8%B1%EC%8A%A4%ED%83%80%20GKG108R",
+      "affiliate_url": ""
+    },
+    "mouse-logitech-g304": {
+      "name": "로지텍 G304 LIGHTSPEED",
+      "category": "무선 마우스",
+      "search_url": "https://www.coupang.com/np/search?q=%EB%A1%9C%EC%A7%80%ED%85%8D%20G304%20%EB%AC%B4%EC%84%A0%20%EB%A7%88%EC%9A%B0%EC%8A%A4",
+      "affiliate_url": ""
+    },
+    "mouse-logitech-m650": {
+      "name": "로지텍 시그니처 M650",
+      "category": "무선 마우스",
+      "search_url": "https://www.coupang.com/np/search?q=%EB%A1%9C%EC%A7%80%ED%85%8D%20%EC%8B%9C%EA%B7%B8%EB%8B%88%EC%B2%98%20M650%20%EB%AC%B4%EC%84%A0%20%EB%A7%88%EC%9A%B0%EC%8A%A4",
+      "affiliate_url": ""
+    },
+    "mouse-mx-master-3s": {
+      "name": "로지텍 MX Master 3S",
+      "category": "무선 마우스",
+      "search_url": "https://www.coupang.com/np/search?q=%EB%A1%9C%EC%A7%80%ED%85%8D%20MX%20Master%203S",
+      "affiliate_url": ""
+    },
+    "charger-sinji-65w": {
+      "name": "신지모루 O PD GaN 65W",
+      "category": "GaN 멀티충전기",
+      "search_url": "https://www.coupang.com/np/search?q=%EC%8B%A0%EC%A7%80%EB%AA%A8%EB%A3%A8%20O%20PD%20GaN%2065W%20%EC%B6%A9%EC%A0%84%EA%B8%B0",
+      "affiliate_url": ""
+    },
+    "charger-baseus-gan5-100w": {
+      "name": "베이스어스 GaN5 Pro 100W",
+      "category": "GaN 멀티충전기",
+      "search_url": "https://www.coupang.com/np/search?q=%EB%B2%A0%EC%9D%B4%EC%8A%A4%EC%96%B4%EC%8A%A4%20GaN5%20Pro%20100W%20%EC%B6%A9%EC%A0%84%EA%B8%B0",
+      "affiliate_url": ""
+    },
+    "charger-ugreen-nexode-100w": {
+      "name": "UGREEN 넥소드 프로 100W 3포트",
+      "category": "GaN 멀티충전기",
+      "search_url": "https://www.coupang.com/np/search?q=UGREEN%20%EB%84%A5%EC%86%8C%EB%93%9C%20%ED%94%84%EB%A1%9C%20100W%203%ED%8F%AC%ED%8A%B8%20%EC%B6%A9%EC%A0%84%EA%B8%B0",
+      "affiliate_url": ""
+    },
+    "hub-ugreen-u35999": {
+      "name": "UGREEN U-35999 6in1",
+      "category": "USB-C 허브",
+      "search_url": "https://www.coupang.com/np/search?q=%EC%9C%A0%EA%B7%B8%EB%A6%B0%20U-35999%206in1%20%ED%97%88%EB%B8%8C",
+      "affiliate_url": ""
+    },
+    "hub-belkin-avc022": {
+      "name": "벨킨 Connect 5in1 (AVC022)",
+      "category": "USB-C 허브",
+      "search_url": "https://www.coupang.com/np/search?q=%EB%B2%A8%ED%82%A8%20AVC022%205in1%20%ED%97%88%EB%B8%8C",
+      "affiliate_url": ""
+    },
+    "hub-belkin-avc009": {
+      "name": "벨킨 7in1 (AVC009fq)",
+      "category": "USB-C 허브",
+      "search_url": "https://www.coupang.com/np/search?q=%EB%B2%A8%ED%82%A8%20AVC009%207in1%20%ED%97%88%EB%B8%8C",
+      "affiliate_url": ""
+    }
+  }
+}
