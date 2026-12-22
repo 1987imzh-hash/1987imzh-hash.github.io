@@ -17,6 +17,16 @@ UPDATED = "2026-12-18"
 UPDATED_KO = "2026년 12월 18일"
 SITE_NAME = "가성비 데스크 셋업 가이드"
 
+# ── 알리익스프레스 제휴 (2026-12-22 한국 배송 KRW 기준) ──────────────────────
+UPDATED_ALI = "2026-12-22"
+UPDATED_ALI_KO = "2026년 12월 22일"
+ALI_TRACKING_ID = "default"
+ALI_DISCLOSURE = (
+    "이 페이지에는 알리익스프레스 어필리에이트 링크가 포함되어 있으며, "
+    "구매 시 일정액의 수수료를 제공받습니다."
+)
+USD_KRW = 1339.3  # 2026-12-22 서울 외환시장 원/달러 기준가
+
 PAGE_TITLE = "가성비 데스크 셋업 비교 가이드 | 개발자·재택근무자 IT 주변기기 추천 (2026.12)"
 PAGE_DESC = (
     "모니터·모니터암·키보드·마우스·GaN 충전기·USB-C 허브 21종을 스펙·가격대·추천 대상으로 "
@@ -427,6 +437,122 @@ PRODUCTS = [
     },
 ]
 
+# ── 알리익스프레스 직구 가성비 픽 (2026-12-22 한국 배송 KRW 기준, 포털 링크 생성) ──
+ALI_PRODUCTS = [
+    {
+        "id": "ali-monitor-lightbar",
+        "cat": "모니터 조명",
+        "name": "홈피쉬 50cm 모니터 라이트 바",
+        "badge": "8K+ 판매",
+        "tagline": "모니터에 걸어 쓰는 USB 라이트 바",
+        "specs": "50cm · USB 전원 · 무단계 밝기 조절 · 색온도 4~5단계 · 60분 타이머 · 블랙/화이트",
+        "price_text": "약 ₩10,100",
+        "usd_text": "≈ $7.5",
+        "meta": "★ 4.9 · 리뷰 1,047",
+        "fit": "모니터 위 보조 조명이 필요한 재택·개발",
+        "product_url": "https://www.aliexpress.com/item/1005007805766024.html",
+        "affiliate_url": "https://s.click.aliexpress.com/e/_c3sDkIQA",
+    },
+    {
+        "id": "ali-laptop-stand",
+        "cat": "노트북 거치대",
+        "name": "알루미늄 접이식 노트북 스탠드",
+        "badge": "20K+ 판매",
+        "tagline": "접어서 들고 다니는 알루미늄 노트북·태블릿 거치대",
+        "specs": "알루미늄 합금 · 각도 조절 접이식 · 8~16인치 노트북·태블릿 · 열 방출 홀 · 그레이/실버",
+        "price_text": "약 ₩4,310 (신규 회원 전용 혜택가 ₩1,503)",
+        "usd_text": "≈ $3.2",
+        "meta": "★ 4.9 · 리뷰 2,326",
+        "fit": "노트북을 눈높이로 올려 목·거북목 부담 줄이기",
+        "product_url": "https://www.aliexpress.com/item/1005008932937285.html",
+        "affiliate_url": "https://s.click.aliexpress.com/e/_c3nzNq5U",
+    },
+    {
+        "id": "ali-desk-mat",
+        "cat": "데스크 매트",
+        "name": "대형 PU 가죽 데스크 매트",
+        "badge": "10K+ 판매",
+        "tagline": "책상 전체를 덮는 방수 PU 가죽 매트",
+        "specs": "60×35 / 80×40 / 90×43 / 100×50 / 120×50cm · 30가지 색상 · 미끄럼 방지 · 오염 닦기 쉬운 PU",
+        "price_text": "약 ₩1,503 (신규 회원 전용 혜택가 · 원가 ₩4,543)",
+        "usd_text": "≈ $1.1",
+        "meta": "★ 4.7 · 리뷰 1,788",
+        "fit": "책상 보호 + 키보드·마우스 패드 겸용",
+        "product_url": "https://www.aliexpress.com/item/1005007082286046.html",
+        "affiliate_url": "https://s.click.aliexpress.com/e/_c4mrysuK",
+    },
+    {
+        "id": "ali-wrist-rest",
+        "cat": "손목 받침대",
+        "name": "천사 날개 메모리폼 손목 받침대 세트",
+        "badge": "9K+ 판매",
+        "tagline": "키보드·마우스용 메모리폼 손목 받침대",
+        "specs": "메모리폼 · 키보드/마우스 세트 · 롱/숏 선택 · 12가지 색상 · 미끄럼 방지 바닥",
+        "price_text": "약 ₩1,503 (신규 회원 전용 혜택가 · 원가 ₩4,276)",
+        "usd_text": "≈ $1.1",
+        "meta": "★ 4.9 · 리뷰 1,224",
+        "fit": "장시간 타이핑할 때 손목 부담 줄이기",
+        "product_url": "https://www.aliexpress.com/item/1005007573036416.html",
+        "affiliate_url": "https://s.click.aliexpress.com/e/_c4BLW602",
+    },
+    {
+        "id": "ali-baseus-cable",
+        "cat": "USB-C 케이블",
+        "name": "Baseus 100W USB-C to USB-C 케이블",
+        "badge": "100K+ 판매",
+        "tagline": "100W/5A PD 고속충전 C to C 케이블",
+        "specs": "100W/5A PD · 60W 옵션 · 1m/2m · 그레이·레드 · 100W 충전기·노트북과 호환",
+        "price_text": "약 ₩1,503 (원가 ₩4,593)",
+        "usd_text": "≈ $1.1",
+        "meta": "★ 4.9 · 리뷰 10,944",
+        "fit": "노트북·아이폰·갤럭시 고속충전",
+        "product_url": "https://www.aliexpress.com/item/1005005912594648.html",
+        "affiliate_url": "https://s.click.aliexpress.com/e/_c2zbRToq",
+    },
+    {
+        "id": "ali-ugreen-hub",
+        "cat": "USB-C 허브",
+        "name": "UGREEN Uno USB-C 허브",
+        "badge": "7K+ 판매",
+        "tagline": "4K60Hz HDMI·PD 100W·USB 3.2 10Gbps 도킹 허브",
+        "specs": "5-in-1 5Gbps / 6-in-1 10Gbps / 7-in-1 5Gbps RJ45 / 8-in-1 10Gbps SDTF · HDMI 2.0 4K@60Hz · PD 100W 패스스루 · USB 3.2 Gen2 최대 10Gbps",
+        "price_text": "약 ₩26,674 (5-in-1 기준 · 원가 ₩52,507)",
+        "usd_text": "≈ $19.9",
+        "meta": "★ 4.8 · 리뷰 1,231",
+        "fit": "노트북 도킹·모니터 연결",
+        "product_url": "https://www.aliexpress.com/item/1005007398525395.html",
+        "affiliate_url": "https://s.click.aliexpress.com/e/_c2xLF6k2",
+    },
+    {
+        "id": "ali-cable-tidy",
+        "cat": "케이블 정리",
+        "name": "케이블 정리 와이어 테이프 (1M/5M)",
+        "badge": "100K+ 판매",
+        "tagline": "감아서 자르는 케이블 정리·보호 테이프",
+        "specs": "1M / 3M / 5M · 블랙·그레이 · 감아서 원하는 길이로 절단 · 충전선·이어폰·마우스선 정리",
+        "price_text": "약 ₩1,503 (신규 회원 전용 혜택가 · 원가 ₩3,604)",
+        "usd_text": "≈ $1.1",
+        "meta": "★ 4.9 · 리뷰 13,955",
+        "fit": "책상 위 케이블 정리",
+        "product_url": "https://www.aliexpress.com/item/1005007097094437.html",
+        "affiliate_url": "https://s.click.aliexpress.com/e/_c4kzSmIm",
+    },
+    {
+        "id": "ali-kbdiy-keycaps",
+        "cat": "키캡",
+        "name": "KBDiy GMK 스타일 PBT 키캡",
+        "badge": "1K+ 판매",
+        "tagline": "체리 프로필 더블샷 PBT 키캡",
+        "specs": "PBT 더블샷 · 체리 프로필 · GMK BOW·WOB·Olivia·Red Samurai 등 · Aula F75/F87 Pro·GMK67·GK61 등 호환 (리뷰 171개 중 14개가 몰드·폰트 편차 언급)",
+        "price_text": "약 ₩18,992 (신규 회원 전용 혜택가 · 원가 ₩27,033)",
+        "usd_text": "≈ $14.2",
+        "meta": "★ 4.7 · 리뷰 171",
+        "fit": "60~100% 배열 기계식 키보드 꾸미기",
+        "product_url": "https://www.aliexpress.com/item/1005005484468911.html",
+        "affiliate_url": "https://s.click.aliexpress.com/e/_c3OssaNk",
+    },
+]
+
 # ── 상황별 추천 조합 ────────────────────────────────────────────────────────
 PICKS = [
     {
@@ -590,6 +716,25 @@ def json_ld() -> str:
                 ],
             },
             {
+                "@type": "ItemList",
+                "name": f"알리익스프레스 직구 가성비 {len(ALI_PRODUCTS)}종",
+                "numberOfItems": len(ALI_PRODUCTS),
+                "itemListElement": [
+                    {
+                        "@type": "ListItem",
+                        "position": i,
+                        "item": {
+                            "@type": "Product",
+                            "name": p["name"],
+                            "description": p["tagline"] + " — " + p["specs"],
+                            "category": p["cat"],
+                            "url": p["product_url"],
+                        },
+                    }
+                    for i, p in enumerate(ALI_PRODUCTS, start=1)
+                ],
+            },
+            {
                 "@type": "FAQPage",
                 "mainEntity": [
                     {
@@ -620,7 +765,7 @@ FAVICON = (
 def render_header() -> str:
     nav_items = [('<a href="#picks">상황별 추천</a>')] + [
         f'<a href="#{c["id"]}">{e(c["nav"])}</a>' for c in CATS
-    ] + ['<a href="#faq">FAQ</a>']
+    ] + ['<a href="#ali">알리 직구</a>', '<a href="#faq">FAQ</a>']
     return f"""<header class="site-header">
   <div class="wrap header-inner">
     <a class="brand" href="#top" aria-label="{e(SITE_NAME)} 홈">
@@ -634,6 +779,9 @@ def render_header() -> str:
 </header>
 <div class="disclosure" role="note">
   <div class="wrap"><strong>쿠팡 파트너스 고지</strong> · 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.</div>
+</div>
+<div class="disclosure ali-disclosure-bar" role="note">
+  <div class="wrap"><strong>알리익스프레스 제휴 고지</strong> · {e(ALI_DISCLOSURE)}</div>
 </div>"""
 
 
@@ -647,7 +795,8 @@ def render_hero() -> str:
       <li><b>{len(CATS)}</b>개 카테고리</li>
       <li><b>{len(PRODUCTS)}</b>개 제품</li>
       <li>가격 시세 <b>{UPDATED}</b> 확인</li>
-      <li>구매 버튼은 쿠팡으로 연결</li>
+      <li>구매 버튼은 쿠팡·알리로 연결</li>
+      <li>알리 직구 픽 <b>{len(ALI_PRODUCTS)}</b>종</li>
     </ul>
   </div>
 </section>"""
@@ -773,6 +922,36 @@ def render_category_section(c: dict) -> str:
 </section>"""
 
 
+def render_ali_section() -> str:
+    cards = []
+    for p in ALI_PRODUCTS:
+        cards.append(
+            f"""      <article class="ali-card" id="{p['id']}">
+        <p class="ali-top"><span class="badge ali-badge">{e(p['badge'])}</span><span class="ali-cat">{e(p['cat'])}</span></p>
+        <h3>{e(p['name'])}</h3>
+        <p class="ali-tag">{e(p['tagline'])}</p>
+        <p class="ali-spec">{e(p['specs'])}</p>
+        <p class="ali-price"><strong>{e(p['price_text'])}</strong><span>{e(p['usd_text'])}</span></p>
+        <p class="ali-meta">{e(p['meta'])}</p>
+        <p class="ali-fit">{e(p['fit'])}</p>
+        <a class="btn-ali" data-ali-slot="{p['id']}" href="{e(p['affiliate_url'])}" target="_blank" rel="noopener noreferrer sponsored" aria-label="{e(p['name'])} 알리익스프레스에서 가격 확인하기">알리익스프레스에서 보기 <span class="arrow" aria-hidden="true">↗</span></a>
+      </article>"""
+        )
+    return f"""<section class="section" id="ali" aria-labelledby="ali-title">
+  <div class="wrap">
+    <div class="ali-disclosure-box" role="note"><strong>알리익스프레스 제휴 고지</strong> · {e(ALI_DISCLOSURE)}</div>
+    <div class="section-head">
+      <h2 id="ali-title"><span class="num ali-num">07</span>알리익스프레스 직구 가성비 추천 {len(ALI_PRODUCTS)}종</h2>
+      <p>국내 쿠팡과 가격 차이가 뚜렷하거나 국내에서 구하기 어려운 데스크 보조 아이템을 알리익스프레스에서 골랐습니다. {UPDATED_ALI_KO} 한국 배송(KRW) 기준 가격·평점이며, 옵션·쿠폰·신규 회원 혜택에 따라 달라집니다.</p>
+    </div>
+    <div class="ali-grid">
+{chr(10).join(cards)}
+    </div>
+    <p class="note">가격·평점·판매량은 {UPDATED_ALI_KO} 알리익스프레스 한국 사이트(KRW) 표시 기준이며, 신규 회원 전용 혜택가와 쿠폰가가 포함된 값입니다. 달러 환산은 같은 날 원/달러 기준가({USD_KRW:,.1f}원)로 계산한 대략치이고, 실제 결제 가격은 옵션·배송지·환율·세일에 따라 달라집니다. 구매 전 상품 페이지에서 최종 가격과 옵션을 확인하세요.</p>
+  </div>
+</section>"""
+
+
 def render_faq() -> str:
     blocks = []
     for q, answers in FAQS:
@@ -802,6 +981,7 @@ def render_footer() -> str:
     return f"""<footer class="site-footer">
   <div class="wrap">
     <p class="footer-disclosure"><strong>쿠팡 파트너스 고지</strong> — 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.</p>
+    <p class="footer-disclosure"><strong>알리익스프레스 제휴 고지</strong> — {e(ALI_DISCLOSURE)}</p>
     <p><strong>가격 안내</strong> — 가격은 {UPDATED_KO} 기준 온라인 최저가 시세를 참고한 대략치이며, 판매처·색상·구성·쿠폰에 따라 수시로 변동됩니다. 스펙은 제조사·판매처 공개 정보를 기준으로 정리했습니다.</p>
     <p><strong>확인 안내</strong> — 실제 제품의 구성과 상태는 각 판매 페이지의 상품 정보를 확인하세요.</p>
     <div class="footer-bottom">
@@ -817,7 +997,7 @@ def build_index() -> str:
         render_hero(),
         render_categories(),
         render_picks(),
-    ] + [render_category_section(c) for c in CATS] + [render_faq()]
+    ] + [render_category_section(c) for c in CATS] + [render_ali_section(), render_faq()]
 
     return f"""<!doctype html>
 <html lang="ko">
@@ -860,14 +1040,36 @@ def build_index() -> str:
 
 
 def build_links() -> dict:
+    # 기존 links.json에 들어 있는 쿠팡 파트너스 affiliate_url은 재빌드할 때 보존합니다.
+    existing = {}
+    existing_path = ROOT / "links.json"
+    if existing_path.exists():
+        try:
+            existing = json.loads(existing_path.read_text(encoding="utf-8")).get("slots", {})
+        except (ValueError, OSError):
+            existing = {}
+
     slots = {}
     for p in PRODUCTS:
+        old = existing.get(p["id"]) or {}
         slots[p["id"]] = {
             "name": p["name"],
             "category": CAT_BY_ID[p["cat"]]["name"],
             "search_url": coupang_search(p["query"]),
-            "affiliate_url": "",
+            "affiliate_url": old.get("affiliate_url", ""),
         }
+
+    ali_slots = {}
+    for p in ALI_PRODUCTS:
+        ali_slots[p["id"]] = {
+            "name": p["name"],
+            "category": p["cat"],
+            "product_url": p["product_url"],
+            "affiliate_url": p["affiliate_url"],
+            "price_text": p["price_text"],
+            "rating": p["meta"],
+        }
+
     return {
         "updated": UPDATED,
         "note": (
@@ -876,6 +1078,17 @@ def build_links() -> dict:
             "페이지를 고치지 않아도 버튼이 자동으로 파트너스 링크로 바뀝니다."
         ),
         "slots": slots,
+        "aliexpress": {
+            "updated": UPDATED_ALI,
+            "tracking_id": ALI_TRACKING_ID,
+            "disclosure": ALI_DISCLOSURE,
+            "note": (
+                "알리익스프레스 제휴 포털(portals.aliexpress.com) Link Generator로 "
+                "Tracking ID 'default', Ship to Korea로 발급한 추적 링크입니다. "
+                "상품 원본 URL은 product_url, 페이지 버튼에 쓰이는 추적 링크는 affiliate_url입니다."
+            ),
+            "slots": ali_slots,
+        },
     }
 
 
@@ -884,7 +1097,7 @@ def build_sitemap() -> str:
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>{SITE_URL}</loc>
-    <lastmod>{UPDATED}</lastmod>
+    <lastmod>{UPDATED_ALI}</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
   </url>

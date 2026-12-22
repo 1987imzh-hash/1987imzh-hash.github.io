@@ -18,6 +18,11 @@
   --warn-ink: #92400e;
   --coupang: #d7212e;
   --coupang-dark: #b31520;
+  --ali: #ff4747;
+  --ali-dark: #d92d20;
+  --ali-soft: #fff5f4;
+  --ali-line: #ffd6d1;
+  --ali-ink: #9f1f15;
   --radius: 16px;
   --radius-sm: 10px;
   --shadow: 0 1px 2px rgba(15, 23, 42, .04), 0 8px 24px rgba(15, 23, 42, .06);
@@ -87,7 +92,7 @@ a { color: var(--brand); }
   font-size: 14px; font-weight: 600; white-space: nowrap;
 }
 .nav a:hover { background: var(--brand-soft); color: var(--brand-ink); }
-.nav a:focus-visible, .btn-coupang:focus-visible, .cat-card:focus-visible, .pick-item a:focus-visible {
+.nav a:focus-visible, .btn-coupang:focus-visible, .btn-ali:focus-visible, .cat-card:focus-visible, .pick-item a:focus-visible {
   outline: 3px solid #93c5fd; outline-offset: 2px;
 }
 
@@ -329,6 +334,65 @@ table.cmp tbody tr:hover { background: #f8fafc; }
 .btn-coupang:hover { background: var(--coupang-dark); transform: translateY(-1px); }
 .btn-coupang .arrow { font-size: 12px; opacity: .9; }
 
+/* ── AliExpress direct-buy picks ─────────── */
+.disclosure.ali-disclosure-bar {
+  background: var(--ali-soft);
+  border-bottom-color: var(--ali-line);
+  color: var(--ali-ink);
+}
+.ali-disclosure-box {
+  background: var(--ali-soft);
+  border: 1px solid var(--ali-line);
+  color: var(--ali-ink);
+  border-radius: var(--radius-sm);
+  padding: 12px 14px;
+  font-size: 13px;
+  line-height: 1.55;
+  margin: 0 0 14px;
+}
+.ali-disclosure-box strong { font-weight: 700; }
+.section-head h2 .num.ali-num { background: var(--ali); }
+.ali-grid {
+  display: grid; gap: 14px;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+}
+.ali-card {
+  display: flex; flex-direction: column;
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  padding: 18px;
+  box-shadow: var(--shadow);
+}
+.ali-card .ali-top {
+  display: flex; align-items: center; justify-content: space-between; gap: 8px;
+  margin: 0 0 8px;
+}
+.badge.ali-badge { color: var(--ali-ink); background: var(--ali-soft); border-color: var(--ali-line); }
+.ali-cat { font-size: 12px; font-weight: 700; color: var(--muted); }
+.ali-card h3 { margin: 0 0 4px; font-size: 16.5px; letter-spacing: -.01em; line-height: 1.4; }
+.ali-tag { margin: 0 0 8px; font-size: 13px; color: var(--muted); line-height: 1.5; }
+.ali-spec { margin: 0 0 10px; font-size: 12.5px; color: var(--ink-2); line-height: 1.55; }
+.ali-price { display: flex; align-items: baseline; flex-wrap: wrap; gap: 8px; margin: 0 0 4px; }
+.ali-price strong { font-size: 15.5px; font-weight: 800; color: var(--ink); letter-spacing: -.01em; }
+.ali-price span { font-size: 12px; font-weight: 600; color: var(--muted); }
+.ali-meta { margin: 0 0 4px; font-size: 12px; color: var(--muted); }
+.ali-fit { margin: 0 0 12px; font-size: 12.5px; color: var(--ink-2); }
+.btn-ali {
+  margin-top: auto;
+  display: inline-flex; align-items: center; justify-content: center; gap: 4px;
+  background: var(--ali); color: #fff !important;
+  text-decoration: none;
+  font-size: 13px; font-weight: 800; line-height: 1.35;
+  padding: 10px 12px;
+  border-radius: 10px;
+  text-align: center;
+  transition: background .15s ease, transform .15s ease;
+  white-space: nowrap;
+}
+.btn-ali:hover { background: var(--ali-dark); transform: translateY(-1px); }
+.btn-ali .arrow { font-size: 12px; opacity: .9; }
+
 /* ── FAQ ────────────────────────────────── */
 .faq { display: grid; gap: 10px; }
 .faq details {
@@ -406,5 +470,5 @@ table.cmp tbody tr:hover { background: #f8fafc; }
 
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
-  .cat-card, .btn-coupang { transition: none; }
+  .cat-card, .btn-coupang, .btn-ali { transition: none; }
 }

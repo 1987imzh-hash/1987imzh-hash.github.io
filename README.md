@@ -23,6 +23,16 @@
 
 링크를 바꾼 뒤 `main` 브랜치에 커밋·푸시하면 1~2분 안에 반영됩니다.
 
+## 알리익스프레스 제휴 링크 (2026-12-22 추가)
+
+- 제휴 포털: https://portals.aliexpress.com/affiportals/web/home.htm (`1987imzh@gmail.com`, Tracking ID `default`, Ship to `Korea`)
+- 링크 생성: 포털 → Tools → Link Generator → 상품 URL 입력 → **Get Tracking Link** → 나온 `https://s.click.aliexpress.com/e/...` 링크를 사용
+- 상품 8종 데이터: `tools/build.py`의 `ALI_PRODUCTS` (2026-12-22 한국 배송 KRW 기준 가격·평점)
+- `links.json`의 `aliexpress.slots`에 상품별 `product_url`(상품 원본)과 `affiliate_url`(추적 링크)이 기록됨
+- 페이지 버튼은 `data-ali-slot`으로 연결되며 `target="_blank" rel="noopener noreferrer sponsored"`가 적용됨
+- 고지 문구: "이 페이지에는 알리익스프레스 어필리에이트 링크가 포함되어 있으며, 구매 시 일정액의 수수료를 제공받습니다." (상단 고지 바·알리 섹션·푸터)
+- 쿠팡 파트너스 `slots`의 `affiliate_url`은 `build.py`를 다시 실행해도 기존 `links.json` 값이 보존됨
+
 ## 수정 후 재빌드
 
 제품·문구·가격을 바꿀 때는 `tools/build.py`의 데이터를 고치고 저장소 루트에서 실행하세요.

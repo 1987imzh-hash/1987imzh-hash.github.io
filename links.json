@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19",
+  "updated": "2026-12-18",
   "note": "affiliate_url이 비어 있으면 search_url(쿠팡 검색)로 연결됩니다. 쿠팡 파트너스 승인 후 각 제품의 affiliate_url에 발급받은 링크를 넣으면 페이지를 고치지 않아도 버튼이 자동으로 파트너스 링크로 바뀝니다.",
   "slots": {
     "monitor-v27q100": {
@@ -127,6 +127,78 @@
       "category": "USB-C 허브",
       "search_url": "https://www.coupang.com/np/search?q=%EB%B2%A8%ED%82%A8%20AVC009%207in1%20%ED%97%88%EB%B8%8C",
       "affiliate_url": "https://link.coupang.com/a/jAt8rVRrB6"
+    }
+  },
+  "aliexpress": {
+    "updated": "2026-12-22",
+    "tracking_id": "default",
+    "disclosure": "이 페이지에는 알리익스프레스 어필리에이트 링크가 포함되어 있으며, 구매 시 일정액의 수수료를 제공받습니다.",
+    "note": "알리익스프레스 제휴 포털(portals.aliexpress.com) Link Generator로 Tracking ID 'default', Ship to Korea로 발급한 추적 링크입니다. 상품 원본 URL은 product_url, 페이지 버튼에 쓰이는 추적 링크는 affiliate_url입니다.",
+    "slots": {
+      "ali-monitor-lightbar": {
+        "name": "홈피쉬 50cm 모니터 라이트 바",
+        "category": "모니터 조명",
+        "product_url": "https://www.aliexpress.com/item/1005007805766024.html",
+        "affiliate_url": "https://s.click.aliexpress.com/e/_c3sDkIQA",
+        "price_text": "약 ₩10,100",
+        "rating": "★ 4.9 · 리뷰 1,047"
+      },
+      "ali-laptop-stand": {
+        "name": "알루미늄 접이식 노트북 스탠드",
+        "category": "노트북 거치대",
+        "product_url": "https://www.aliexpress.com/item/1005008932937285.html",
+        "affiliate_url": "https://s.click.aliexpress.com/e/_c3nzNq5U",
+        "price_text": "약 ₩4,310 (신규 회원 전용 혜택가 ₩1,503)",
+        "rating": "★ 4.9 · 리뷰 2,326"
+      },
+      "ali-desk-mat": {
+        "name": "대형 PU 가죽 데스크 매트",
+        "category": "데스크 매트",
+        "product_url": "https://www.aliexpress.com/item/1005007082286046.html",
+        "affiliate_url": "https://s.click.aliexpress.com/e/_c4mrysuK",
+        "price_text": "약 ₩1,503 (신규 회원 전용 혜택가 · 원가 ₩4,543)",
+        "rating": "★ 4.7 · 리뷰 1,788"
+      },
+      "ali-wrist-rest": {
+        "name": "천사 날개 메모리폼 손목 받침대 세트",
+        "category": "손목 받침대",
+        "product_url": "https://www.aliexpress.com/item/1005007573036416.html",
+        "affiliate_url": "https://s.click.aliexpress.com/e/_c4BLW602",
+        "price_text": "약 ₩1,503 (신규 회원 전용 혜택가 · 원가 ₩4,276)",
+        "rating": "★ 4.9 · 리뷰 1,224"
+      },
+      "ali-baseus-cable": {
+        "name": "Baseus 100W USB-C to USB-C 케이블",
+        "category": "USB-C 케이블",
+        "product_url": "https://www.aliexpress.com/item/1005005912594648.html",
+        "affiliate_url": "https://s.click.aliexpress.com/e/_c2zbRToq",
+        "price_text": "약 ₩1,503 (원가 ₩4,593)",
+        "rating": "★ 4.9 · 리뷰 10,944"
+      },
+      "ali-ugreen-hub": {
+        "name": "UGREEN Uno USB-C 허브",
+        "category": "USB-C 허브",
+        "product_url": "https://www.aliexpress.com/item/1005007398525395.html",
+        "affiliate_url": "https://s.click.aliexpress.com/e/_c2xLF6k2",
+        "price_text": "약 ₩26,674 (5-in-1 기준 · 원가 ₩52,507)",
+        "rating": "★ 4.8 · 리뷰 1,231"
+      },
+      "ali-cable-tidy": {
+        "name": "케이블 정리 와이어 테이프 (1M/5M)",
+        "category": "케이블 정리",
+        "product_url": "https://www.aliexpress.com/item/1005007097094437.html",
+        "affiliate_url": "https://s.click.aliexpress.com/e/_c4kzSmIm",
+        "price_text": "약 ₩1,503 (신규 회원 전용 혜택가 · 원가 ₩3,604)",
+        "rating": "★ 4.9 · 리뷰 13,955"
+      },
+      "ali-kbdiy-keycaps": {
+        "name": "KBDiy GMK 스타일 PBT 키캡",
+        "category": "키캡",
+        "product_url": "https://www.aliexpress.com/item/1005005484468911.html",
+        "affiliate_url": "https://s.click.aliexpress.com/e/_c3OssaNk",
+        "price_text": "약 ₩18,992 (신규 회원 전용 혜택가 · 원가 ₩27,033)",
+        "rating": "★ 4.7 · 리뷰 171"
+      }
     }
   }
 }
